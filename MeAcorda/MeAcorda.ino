@@ -91,3 +91,7 @@ void loop() {
   //Aguarda x segundo e repete o processo
   delay (10000);
 }
+kasjdfk;ajsdfkjas;dfjk
+asdfkjas;dflj
+asdklfj;asdfkjasasdfjaksldjf
+;lkjasdf
